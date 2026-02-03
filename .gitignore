@@ -1,0 +1,17 @@
+node_modules/
+dist/
+*.log
+npm-debug.log*
+pnpm-debug.log*
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+.env
+.env.local
+.env.*
+.masterkey
+config.json
+coverage/
