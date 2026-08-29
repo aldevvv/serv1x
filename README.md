@@ -143,6 +143,10 @@ MIT License - see [LICENSE](LICENSE) for details.
 
 ## Author
 
-**aldevvv** - [@aldevvv](https://github.com/aldevvv)
+**Muhammad Alif** (AlDev / [@aldevvv](https://github.com/aldevvv))
 
+Open Source Developer based in Makassar, Indonesia.
 
+- Website: [mhdalif.id](https://www.mhdalif.id)
+- Project page: [mhdalif.id/projects/serv1x](https://www.mhdalif.id/projects/serv1x)
+- LinkedIn: [mhdalif-id](https://www.linkedin.com/in/mhdalif-id/)
